@@ -29,4 +29,23 @@ describe('squad data', () => {
       expect(all.some((p) => p.pos === pos)).toBe(true);
     }
   });
+
+  it('lists the same player consistently across squads', () => {
+    const seen = {};
+    for (const { club, decade, players } of squads) {
+      for (const p of players) {
+        (seen[p.name] ??= []).push({ where: `${club.name} ${decade}s`, pos: p.pos });
+      }
+    }
+    for (const [name, rows] of Object.entries(seen)) {
+      const keeper = rows.map((r) => r.pos === 'GK');
+      // A keeper is a keeper everywhere. Catches a typo'd position.
+      expect(new Set(keeper).size, `${name}: ${JSON.stringify(rows)}`).toBe(1);
+    }
+  });
+
+  it('gives most squads a keeper so the GK spot stays fillable', () => {
+    const withKeeper = squads.filter((s) => s.players.some((p) => p.pos === 'GK'));
+    expect(withKeeper.length / squads.length).toBeGreaterThan(0.85);
+  });
 });
