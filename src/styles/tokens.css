@@ -1,0 +1,23 @@
+/* Design tokens. Light first, then dark by system setting and by explicit data-theme. */
+:root{
+  --bg:#eef1ec; --panel:#fbfcfa; --fg:#13211a; --muted:#566559; --line:#d2d9d0;
+  --pitch:#1d5a3c; --pitch2:#1a5236; --chalk:#eaf2e8; --on-chalk:#13211a;
+  --accent:#f0c43a; --accent-ink:#2a2100;
+  --win:#238a57; --draw:#c79a1c; --loss:#c44a3e; --ring:#0b6b43;
+  --font-display:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  --font-body:'Barlow',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1612; --panel:#16211b; --fg:#e7efe9; --muted:#93a498; --line:#2a3a31;
+    --pitch:#174a31; --pitch2:#14432c; --chalk:#dfeadc; --on-chalk:#13211a;
+    --win:#3fb97c; --draw:#d8ad33; --loss:#e0675a; --ring:#f0c43a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1612; --panel:#16211b; --fg:#e7efe9; --muted:#93a498; --line:#2a3a31;
+  --pitch:#174a31; --pitch2:#14432c; --chalk:#dfeadc; --on-chalk:#13211a;
+  --win:#3fb97c; --draw:#d8ad33; --loss:#e0675a; --ring:#f0c43a;
+  color-scheme:dark;
+}

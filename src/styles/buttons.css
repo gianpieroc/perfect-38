@@ -1,0 +1,6 @@
+.btn{font:700 17px/1 var(--font-display);letter-spacing:.08em;text-transform:uppercase;padding:13px 20px;border-radius:8px;border:2px solid var(--fg);background:transparent;cursor:pointer}
+.btn:hover:not(:disabled){background:var(--fg);color:var(--bg)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover:not(:disabled){background:var(--accent);color:var(--accent-ink);filter:brightness(.95)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.small{font-size:15px;padding:9px 13px}

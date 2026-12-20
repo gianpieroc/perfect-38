@@ -1,0 +1,35 @@
+{
+  "name": "perfect-38",
+  "version": "1.0.0",
+  "description": "A football draft game: spin a club and a decade, draft an XI, try to win all 38.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gianpieroc/perfect-38.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gianpieroc/perfect-38/issues"
+  },
+  "homepage": "https://github.com/gianpieroc/perfect-38#readme",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
